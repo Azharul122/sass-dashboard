@@ -3,6 +3,7 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
 }
 
 @theme inline {
@@ -10,6 +11,17 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+}
+
+
+@theme {
+  --color-primary-bg: #04535c;
+  --color-primary-bg-hover: #03444b;
+  --color-primary-text: #f7c25f;
+  --color-primary-text-hover: #ffd27a;
+
+  --color-background: #ffffff;
+  --color-foreground: #171717;
 }
 
 @media (prefers-color-scheme: dark) {
