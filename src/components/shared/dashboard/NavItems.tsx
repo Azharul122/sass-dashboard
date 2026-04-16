@@ -71,7 +71,7 @@ export function NavItem({ item, depth = 0 }: NavItemProps) {
         "flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-150",
         depth === 0 ? "" : "",
         isActive
-          ? "bg-white text-brand font-semibold shadow-sm"
+          ? "bg-white text-secondary font-semibold shadow-sm"
           : "hover:bg-white/10 hover:text-white"
       )}
     >

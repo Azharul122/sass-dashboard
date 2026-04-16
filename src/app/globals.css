@@ -17,8 +17,12 @@
 @theme {
   --color-primary-bg: #04535c;
   --color-primary-bg-hover: #03444b;
+
+
   --color-primary-text: #f7c25f;
   --color-primary-text-hover: #ffd27a;
+  --color-secondary: #5ed9ba;
+  --color-secondary-hover: #4db8a0;
 
   --color-background: #ffffff;
   --color-foreground: #171717;
